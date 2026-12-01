@@ -9,7 +9,7 @@ A portable Windows cleaner and optimizer in a single 15 MB executable. Clear jun
 - **93 cleanup targets in 9 groups**, including AI app caches and dead registry entries
 - **156 system tweaks**, each one reversible on its own
 - **32 repair tools**, grouped by the problem you are trying to solve rather than by command
-- **No installer, no telemetry, no account** — unzip and run
+- **No installer, no telemetry, no account** — run the exe directly
 
 ![Overview → Junk cleanup → System optimizer → Startup manager → Disk space → Hardware info](docs/img/demo.gif)
 
@@ -165,7 +165,7 @@ Taken from v1.2.0; light and dark themes both available.
 
 Latest build: <https://opt.3z9w.com> (fast inside mainland China) or [Releases](https://github.com/3z9w/3z9wopt/releases).
 
-Unzip and run the exe — there is nothing to install.
+Run the exe directly — there is nothing to install.
 
 ## Build from source
 

@@ -12,7 +12,7 @@
 
 已收录于阮一峰《科技爱好者周刊》[第 417 期](https://www.ruanyifeng.com/blog/2026/10/weekly-issue-417.html)
 
-Windows 10 及以上系统通用 · GPLv3 开源授权 · 15 MB 单文件，解压即用
+Windows 10 及以上系统通用 · GPLv3 开源授权 · 14.6 MB 单文件，双击即用
 
 ---
 
@@ -136,7 +136,7 @@ Windows 10 及以上系统通用 · GPLv3 开源授权 · 15 MB 单文件，解�
 
 最新版：<https://opt.3z9w.com>（国内直连）或 [Releases](https://github.com/3z9w/3z9wopt/releases)。
 
-解压后双击 exe 就能用，不用安装。
+双击 exe 就能用，不用安装、不用解压。
 
 **如果杀软把它拦了**，多半是误报：软件没有代码签名，部分引擎会把新版本判成风险程序。
 
