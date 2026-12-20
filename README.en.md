@@ -210,7 +210,7 @@ Released under [GPLv3](LICENSE):
 
 ## 💛 Support
 
-If 3z9wOpt has been useful to you, feel free to support its ongoing maintenance with a voluntary WeChat donation. The software stays free, and donating never affects features or support priority.
+If this software has been useful to you, feel free to support its ongoing maintenance with a voluntary WeChat donation. The software stays free, and donating never affects features or support priority.
 
 <p align="center">
   <img src="docs/img/zanshang.png" alt="WeChat donation QR code" width="240">
