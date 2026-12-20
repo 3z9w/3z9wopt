@@ -5,10 +5,10 @@
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/Windows%2010/11-0078d4?style=for-the-badge" alt="Windows 10/11" />
-<img src="https://img.shields.io/badge/GPLv3-2ea043?style=for-the-badge" alt="GPLv3" />
-<img src="https://img.shields.io/badge/14.6%20MB%20%E5%8D%95%E6%96%87%E4%BB%B6-fe7d37?style=for-the-badge" alt="14.6 MB 单文件" />
-<img src="https://img.shields.io/badge/10%20%E6%A8%A1%E5%9D%97%20%C2%B7%2032%20%E5%B7%A5%E5%85%B7-8250df?style=for-the-badge" alt="10 模块 · 32 工具" />
+<a href="https://www.3z9w.com"><img src="https://img.shields.io/badge/Windows%2010/11-0078d4?style=for-the-badge" width="199" alt="Windows 10/11"></a>
+<a href="LICENSE"><img src="https://img.shields.io/badge/GPLv3-2ea043?style=for-the-badge" width="95" alt="GPLv3"></a>
+<a href="https://opt.3z9w.com"><img src="https://img.shields.io/badge/14.6%20MB%20%E5%8D%95%E6%96%87%E4%BB%B6-fe7d37?style=for-the-badge" width="165" alt="14.6 MB 单文件"></a>
+<a href="https://www.3z9w.com"><img src="https://img.shields.io/badge/10%20%E6%A8%A1%E5%9D%97%20%C2%B7%2032%20%E5%B7%A5%E5%85%B7-8250df?style=for-the-badge" width="179" alt="10 模块 · 32 工具"></a>
 
 </div>
 
