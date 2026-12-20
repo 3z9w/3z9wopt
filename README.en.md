@@ -1,10 +1,11 @@
 # 3z9wOpt — Windows Cleaner, Optimizer & System Toolbox
 
+> [!WARNING]
+> ⚠️ **Heads-up:** the program is not code-signed, so some antivirus tools may flag and quarantine it as a false positive. Whitelist it (or temporarily disable your AV) before first run.
+
 **English** · [简体中文](README.md)
 
 A portable Windows cleaner and optimizer in a single 15 MB executable. Clear junk files, switch off the settings that slow Windows down, uninstall apps and sweep up what they leave behind, see what is actually eating your disk, back up driver packages, read blue-screen crash dumps, and run 32 built-in repair tools — all from one window.
-
-> ⚠️ **Heads-up:** the program is not code-signed, so some antivirus tools may flag and quarantine it as a false positive. Whitelist it (or temporarily disable your AV) before first run.
 
 - **93 cleanup targets in 9 groups**, including AI app caches and dead registry entries
 - **156 system tweaks**, each one reversible on its own
@@ -14,6 +15,10 @@ A portable Windows cleaner and optimizer in a single 15 MB executable. Clear jun
 ![Overview → Junk cleanup → System optimizer → Startup manager → Disk space → Hardware info](docs/img/demo.gif)
 
 [Download](https://opt.3z9w.com) · [Website](https://www.3z9w.com) · [Changelog](更新记录.md) · [Gitee mirror](https://gitee.com/opt3z9w/3z9wopt)
+
+[What's next](更新预告.md)
+
+[Discuss / suggest a feature](https://github.com/3z9w/3z9wopt/issues/new)
 
 Featured in [Ruanyifeng's Weekly, issue 417](https://www.ruanyifeng.com/blog/2026/10/weekly-issue-417.html) — a long-running Chinese tech newsletter.
 
