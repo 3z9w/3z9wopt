@@ -203,3 +203,13 @@ v1.2.0 实拍，支持浅色 / 深色两套主题。
 「无名大叔」和「3z9wOpt」的名称、Logo、赞赏码不在授权范围内，fork 后请替换成你自己的。
 
 第三方组件许可见 [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md)。
+
+## 💛 赞赏支持
+
+如果 3z9wOpt 帮到了你，欢迎通过微信自愿赞赏，支持项目持续维护。软件保持免费，赞赏与否不会影响功能使用或支持优先级。
+
+<p align="center">
+  <img src="docs/img/zanshang.png" alt="微信赞赏码" width="240">
+</p>
+
+<p align="center"><sub>用微信扫码即可。感谢每一份支持。</sub></p>
