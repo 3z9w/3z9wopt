@@ -18,11 +18,19 @@
 
 ![界面演示：总览 → 垃圾清理 → 系统优化 → 启动项管理 → 磁盘空间 → 本机配置](docs/img/demo.gif)
 
-[下载](https://opt.3z9w.com) · [官网](https://www.3z9w.com) · [更新记录](更新记录.md) · [Gitee 镜像](https://gitee.com/opt3z9w/3z9wopt) · [English](README.en.md)
+<div align="center">
 
-[更新预告](更新预告.md)
+[![下载](https://img.shields.io/badge/%E4%B8%8B%E8%BD%BD-2ea043?style=flat-square)](https://opt.3z9w.com) [![官网](https://img.shields.io/badge/%E5%AE%98%E7%BD%91-0078d4?style=flat-square)](https://www.3z9w.com) [![更新记录](https://img.shields.io/badge/%E6%9B%B4%E6%96%B0%E8%AE%B0%E5%BD%95-57606a?style=flat-square)](更新记录.md) [![Gitee 镜像](https://img.shields.io/badge/Gitee%20%E9%95%9C%E5%83%8F-fe7d37?style=flat-square)](https://gitee.com/opt3z9w/3z9wopt) [![English](https://img.shields.io/badge/English-6e7781?style=flat-square)](README.en.md)
 
-[参与讨论 / 提建议](https://github.com/3z9w/3z9wopt/issues/new)
+</div>
+
+<div align="center">
+
+[![更新预告](https://img.shields.io/badge/%E6%9B%B4%E6%96%B0%E9%A2%84%E5%91%8A-8250df?style=for-the-badge)](更新预告.md)
+
+[![参与讨论 · 提建议](https://img.shields.io/badge/%E5%8F%82%E4%B8%8E%E8%AE%A8%E8%AE%BA%20%C2%B7%20%E6%8F%90%E5%BB%BA%E8%AE%AE-1f883d?style=for-the-badge)](https://github.com/3z9w/3z9wopt/issues/new)
+
+</div>
 
 已收录于阮一峰《科技爱好者周刊》[第 417 期](https://www.ruanyifeng.com/blog/2026/10/weekly-issue-417.html)
 
