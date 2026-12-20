@@ -1,4 +1,4 @@
-# 3z9wOpt — Windows Cleaner, Optimizer & System Toolbox
+# 3z9wOpt
 
 > [!WARNING]
 > ⚠️ **Heads-up:** the program is not code-signed, so some antivirus tools may flag and quarantine it as a false positive. Whitelist it (or temporarily disable your AV) before first run.
