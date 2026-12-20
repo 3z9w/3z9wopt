@@ -3,6 +3,15 @@
 > [!WARNING]
 > ⚠️ **Heads-up:** the program is not code-signed, so some antivirus tools may flag and quarantine it as a false positive. Whitelist it (or temporarily disable your AV) before first run.
 
+<div align="center">
+
+<img src="https://img.shields.io/badge/Windows%2010/11-0078d4?style=for-the-badge" alt="Windows 10/11" />
+<img src="https://img.shields.io/badge/GPLv3-2ea043?style=for-the-badge" alt="GPLv3" />
+<img src="https://img.shields.io/badge/15%20MB%20single%20exe-fe7d37?style=for-the-badge" alt="15 MB single exe" />
+<img src="https://img.shields.io/badge/10%20modules%20-%2032%20tools-8250df?style=for-the-badge" alt="10 modules, 32 tools" />
+
+</div>
+
 **English** · [简体中文](README.md)
 
 A portable Windows cleaner and optimizer in a single 15 MB executable. Clear junk files, switch off the settings that slow Windows down, uninstall apps and sweep up what they leave behind, see what is actually eating your disk, back up driver packages, read blue-screen crash dumps, and run 32 built-in repair tools — all from one window.
@@ -26,9 +35,9 @@ Windows 10 and 11 · GPLv3 · 15 MB single executable
 
 ---
 
-## What it does
+## 🧩 What it does
 
-### Overview
+### 📊 Overview
 
 Scans the machine on launch and tells you what to fix first and what to leave alone.
 
@@ -36,7 +45,7 @@ Scans the machine on launch and tells you what to fix first and what to leave al
 - **Three next actions** — each with a rough time estimate, one click to jump to the page that fixes it
 - **Health score** — the five results rolled into a single number
 
-### Hardware info
+### 💻 Hardware info
 
 Reads what the machine actually is, down to memory module model, slot and frequency; the whole report can be exported in one click.
 
@@ -44,7 +53,7 @@ Reads what the machine actually is, down to memory module model, slot and freque
 - **Which channel each stick sits in**, CPU cache and codename, motherboard, BIOS version, GPU
 - **Unreadable values say "unavailable"** — never blank, never a made-up default
 
-### Junk cleanup
+### 🧹 Junk cleanup
 
 Finds the temp files, caches, logs and traces left behind by Windows, browsers and everyday apps — then lets you decide what to delete. Pair it with the disk space analyzer to see what is really filling the drive first.
 
@@ -66,7 +75,7 @@ Finds the temp files, caches, logs and traces left behind by Windows, browsers a
 - **Per-account enumeration** — multi-account apps (QQ, WeChat, Thunder, Baidu Netdisk) are listed separately; you pick which account to clean
 - **Traces are unticked by default** — you have to select them. Files in use are never force-deleted; they are queued for the next boot
 
-### System optimizer
+### ⚡ System optimizer
 
 Turns off the switches in Windows that slow it down, push ads, or collect data. Anything you turn off can be turned back on, and every change stays in the log.
 
@@ -86,7 +95,7 @@ Turns off the switches in Windows that slow it down, push ads, or collect data. 
 - **Every item has its own switch and its own undo** — you can stop halfway, or roll back just one item
 - **Each item is marked as needing a reboot or not** — one-click optimize only ticks what actually measured slow on this machine, and you can untick any of it in the dialog
 
-### App uninstaller
+### 🗑️ App uninstaller
 
 Uninstalls both desktop software and built-in Windows apps, then cleans up the registry keys and folders they leave behind.
 
@@ -97,7 +106,7 @@ Uninstalls both desktop software and built-in Windows apps, then cleans up the r
 - **Re-enumerates after uninstalling**, to confirm the entry is really gone
 - Falls back to the registry for UWP enumeration on systems with PowerShell removed
 
-### Disk space
+### 💾 Disk space
 
 Scans the drive and shows which folders and files take up the most room; run it before junk cleanup and you will free more.
 
@@ -107,7 +116,7 @@ Scans the drive and shows which folders and files take up the most room; run it 
 - **Deletability is checked before anything is offered for deletion** — system, program, game, cloud-sync, key and in-use files make the whole group non-deletable, with no way to force it
 - **When a file exists in two versions, the one in use is kept** — chosen by process locks and path risk, not by filename or date
 
-### Startup manager
+### 🚀 Startup manager
 
 Manages what starts with Windows, so you can turn off what you do not need and boot faster.
 
@@ -117,7 +126,7 @@ Manages what starts with Windows, so you can turn off what you do not need and b
 - **Services can only be stopped, not deleted**
 - **Seconds saved are shown per item**, estimated from this machine's own boot records — not a fixed number copied from somewhere
 
-### Drivers
+### 🔧 Drivers
 
 Exports driver packages by category so you have a copy, then installs them back after a reinstall.
 
@@ -125,14 +134,14 @@ Exports driver packages by category so you have a copy, then installs them back 
 - **Exports as `category / driver name`, whole package** — nothing ticked means export everything; Windows installs on other drives can be exported too
 - **Add driver** — pick a folder, every `.inf` inside is installed recursively, which is how you roll back to an older version from a backup; this page does not delete drivers — use Device Manager for that
 
-### BSOD analyzer
+### 💙 BSOD analyzer
 
 No WinDbg, no symbol server. Reads crash dumps directly and gives you the bug check code, the kernel call stack and the suspect driver in one pass.
 
 - **Finds Minidump and MEMORY.DMP automatically** — 32-bit dumps are read for code and parameters; stack walking is x64 only
 - **Built-in bug check table** — verdict, common causes and next steps for each parameter, so you do not have to search the code
 
-### Toolbox
+### 🧰 Toolbox
 
 No internet, printer won't print, update won't install, Windows won't boot — the problems you actually hit. No need to remember which command to type.
 
@@ -142,7 +151,7 @@ No internet, printer won't print, update won't install, Windows won't boot — t
 
 ---
 
-## Screenshots
+## 🖼️ Screenshots
 
 Taken from v1.2.0; light and dark themes both available.
 
@@ -166,13 +175,13 @@ Taken from v1.2.0; light and dark themes both available.
 
 ![Toolbox: guided troubleshooting plus 32 tools](docs/img/shot-tools.jpg)
 
-## Download and install
+## 📥 Download and install
 
 Latest build: <https://opt.3z9w.com> (fast inside mainland China) or [Releases](https://github.com/3z9w/3z9wopt/releases).
 
 Run the exe directly — there is nothing to install.
 
-## Build from source
+## 🔨 Build from source
 
 Go 1.26+, no `vendor/` directory, network available.
 
@@ -182,7 +191,7 @@ build.cmd release
 
 The whole UI is one file: `design/ui-prototype.html` (inline CSS and JS, no frontend build chain). Version and build date are injected at compile time, so a fresh clone reports its own values.
 
-## FAQ
+## ❓ FAQ
 
 **Is it free?**
 Yes. GPLv3 — use it, modify it, redistribute it, including commercially. If you distribute a modified version, it has to stay GPLv3.
@@ -202,7 +211,7 @@ The binary is not code-signed. Some engines flag new, unsigned releases as suspi
 **Does it need .NET or anything installed?**
 No runtime to install. The exe is self-contained apart from WebView2.
 
-## License
+## 📄 License
 
 Released under [GPLv3](LICENSE):
 
