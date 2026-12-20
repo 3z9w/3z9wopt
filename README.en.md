@@ -14,25 +14,31 @@ A portable Windows cleaner and optimizer in a single 15 MB executable. Clear jun
 
 ![Overview → Junk cleanup → System optimizer → Startup manager → Disk space → Hardware info](docs/img/demo.gif)
 
-<div align="center">
+<table>
+<tr><td align="center">
 
-<a href="https://opt.3z9w.com"><img src="https://img.shields.io/badge/Download-2ea043?style=for-the-badge" width="144" alt="Download"></a>
-<a href="https://www.3z9w.com"><img src="https://img.shields.io/badge/Website-0078d4?style=for-the-badge" width="120" alt="Website"></a>
-<a href="更新记录.md"><img src="https://img.shields.io/badge/Changelog-57606a?style=for-the-badge" width="149" alt="Changelog"></a>
-<a href="README.md"><img src="https://img.shields.io/badge/%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-6e7781?style=for-the-badge" width="99" alt="简体中文"></a>
+<a href="https://opt.3z9w.com"><img src="https://img.shields.io/badge/Download-2ea043?style=flat-square" width="130" alt="Download"></a>
+<a href="https://www.3z9w.com"><img src="https://img.shields.io/badge/Website-0078d4?style=flat-square" width="106" alt="Website"></a>
+<a href="更新记录.md"><img src="https://img.shields.io/badge/Changelog-57606a?style=flat-square" width="138" alt="Changelog"></a>
+<a href="README.md"><img src="https://img.shields.io/badge/%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-6e7781?style=flat-square" width="110" alt="简体中文"></a>
 
-</div>
+<br>
 
-<div align="center">
+<a href="更新预告.md"><img src="https://img.shields.io/badge/What%27s%20next-8250df?style=flat-square" width="150" alt="What's next"></a>
+<a href="https://github.com/3z9w/3z9wopt/issues/new"><img src="https://img.shields.io/badge/Discuss%20/%20suggest-1f883d?style=flat-square&logo=github&logoColor=white" width="250" alt="Discuss / suggest"></a>
 
-<a href="更新预告.md"><img src="https://img.shields.io/badge/What%27s%20next-8250df?style=for-the-badge" width="164" alt="What's next"></a>
-<a href="https://github.com/3z9w/3z9wopt/issues/new"><img src="https://img.shields.io/badge/Discuss%20/%20suggest-1f883d?style=for-the-badge&logo=github&logoColor=white" width="259" alt="Discuss / suggest"></a>
-
-</div>
+</td></tr>
+<tr><td align="center">
 
 Featured in [Ruanyifeng's Weekly, issue 417](https://www.ruanyifeng.com/blog/2026/10/weekly-issue-417.html) — a long-running Chinese tech newsletter.
 
+</td></tr>
+<tr><td align="center">
+
 Windows 10 and 11 · GPLv3 · 15 MB single executable
+
+</td></tr>
+</table>
 
 ---
 
