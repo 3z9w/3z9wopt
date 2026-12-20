@@ -3,15 +3,6 @@
 > [!WARNING]
 > ⚠️ **Heads-up:** the program is not code-signed, so some antivirus tools may flag and quarantine it as a false positive. Whitelist it (or temporarily disable your AV) before first run.
 
-<div align="center">
-
-<a href="https://www.3z9w.com"><img src="https://img.shields.io/badge/Windows%2010/11-0078d4?style=for-the-badge" width="199" alt="Windows 10/11"></a>
-<a href="LICENSE"><img src="https://img.shields.io/badge/GPLv3-2ea043?style=for-the-badge" width="95" alt="GPLv3"></a>
-<a href="https://opt.3z9w.com"><img src="https://img.shields.io/badge/15%20MB%20single%20exe-fe7d37?style=for-the-badge" width="213" alt="15 MB single exe"></a>
-<a href="https://www.3z9w.com"><img src="https://img.shields.io/badge/10%20modules%20-%2032%20tools-8250df?style=for-the-badge" width="272" alt="10 modules - 32 tools"></a>
-
-</div>
-
 **English** · [简体中文](README.md)
 
 A portable Windows cleaner and optimizer in a single 15 MB executable. Clear junk files, switch off the settings that slow Windows down, uninstall apps and sweep up what they leave behind, see what is actually eating your disk, back up driver packages, read blue-screen crash dumps, and run 32 built-in repair tools — all from one window.
