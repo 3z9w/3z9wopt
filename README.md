@@ -23,20 +23,14 @@
 <a href="https://opt.3z9w.com"><img src="https://img.shields.io/badge/%E4%B8%8B%E8%BD%BD-2ea043?style=for-the-badge" width="66" alt="下载"></a>
 <a href="https://www.3z9w.com"><img src="https://img.shields.io/badge/%E5%AE%98%E7%BD%91-0078d4?style=for-the-badge" width="66" alt="官网"></a>
 <a href="更新记录.md"><img src="https://img.shields.io/badge/%E6%9B%B4%E6%96%B0%E8%AE%B0%E5%BD%95-57606a?style=for-the-badge" width="99" alt="更新记录"></a>
-<a href="https://gitee.com/opt3z9w/3z9wopt"><img src="https://img.shields.io/badge/Gitee%20%E9%95%9C%E5%83%8F-fe7d37?style=for-the-badge" width="130" alt="Gitee 镜像"></a>
 <a href="README.en.md"><img src="https://img.shields.io/badge/English-6e7781?style=for-the-badge" width="118" alt="English"></a>
 
 </div>
 
 <div align="center">
 
-<a href="更新预告.md"><img src="https://img.shields.io/badge/%E6%9B%B4%E6%96%B0%E9%A2%84%E5%91%8A-8250df?style=for-the-badge" width="153" alt="更新预告"></a>
-
-</div>
-
-<div align="center">
-
-<a href="https://github.com/3z9w/3z9wopt/issues/new"><img src="https://img.shields.io/badge/%E5%8F%82%E4%B8%8E%E8%AE%A8%E8%AE%BA%20%C2%B7%20%E6%8F%90%E5%BB%BA%E8%AE%AE-1f883d?style=for-the-badge&logo=github&logoColor=white" width="302" alt="参与讨论 · 提建议"></a>
+<a href="更新预告.md"><img src="https://img.shields.io/badge/%E6%9B%B4%E6%96%B0%E9%A2%84%E5%91%8A-8250df?style=for-the-badge" width="99" alt="更新预告"></a>
+<a href="https://github.com/3z9w/3z9wopt/issues/new"><img src="https://img.shields.io/badge/%E6%84%8F%E8%A7%81%E5%BB%BA%E8%AE%AE-1f883d?style=for-the-badge&logo=github&logoColor=white" width="127" alt="意见建议"></a>
 
 </div>
 
