@@ -9,31 +9,13 @@
 
 ![界面演示：总览 → 垃圾清理 → 系统优化 → 启动项管理 → 磁盘空间 → 本机配置](docs/img/demo.gif)
 
-<table>
-<tr><td align="center">
+[下载](https://opt.3z9w.com) · [官网](https://www.3z9w.com) · [更新记录](更新记录.md) · [English](README.en.md)
 
-<a href="https://opt.3z9w.com"><img src="https://img.shields.io/badge/%E4%B8%8B%E8%BD%BD-2ea043?style=flat-square" width="66" alt="下载"></a>
-<a href="https://www.3z9w.com"><img src="https://img.shields.io/badge/%E5%AE%98%E7%BD%91-0078d4?style=flat-square" width="66" alt="官网"></a>
-<a href="更新记录.md"><img src="https://img.shields.io/badge/%E6%9B%B4%E6%96%B0%E8%AE%B0%E5%BD%95-57606a?style=flat-square" width="110" alt="更新记录"></a>
-<a href="README.en.md"><img src="https://img.shields.io/badge/English-6e7781?style=flat-square" width="98" alt="English"></a>
-
-<br>
-
-<a href="更新预告.md"><img src="https://img.shields.io/badge/%E6%9B%B4%E6%96%B0%E9%A2%84%E5%91%8A-8250df?style=flat-square" width="110" alt="更新预告"></a>
-<a href="https://github.com/3z9w/3z9wopt/issues/new"><img src="https://img.shields.io/badge/%E6%84%8F%E8%A7%81%E5%BB%BA%E8%AE%AE-1f883d?style=flat-square&logo=github&logoColor=white" width="146" alt="意见建议"></a>
-
-</td></tr>
-<tr><td align="center">
+[更新预告](更新预告.md) · [意见建议](https://github.com/3z9w/3z9wopt/issues/new)
 
 已收录于阮一峰《科技爱好者周刊》[第 417 期](https://www.ruanyifeng.com/blog/2026/10/weekly-issue-417.html)
 
-</td></tr>
-<tr><td align="center">
-
 Windows 10 及以上系统通用 · GPLv3 开源授权 · 14.6 MB 单文件，双击即用
-
-</td></tr>
-</table>
 
 ---
 
