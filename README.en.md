@@ -23,11 +23,19 @@ A portable Windows cleaner and optimizer in a single 15 MB executable. Clear jun
 
 ![Overview → Junk cleanup → System optimizer → Startup manager → Disk space → Hardware info](docs/img/demo.gif)
 
-[Download](https://opt.3z9w.com) · [Website](https://www.3z9w.com) · [Changelog](更新记录.md) · [Gitee mirror](https://gitee.com/opt3z9w/3z9wopt)
+<div align="center">
 
-[What's next](更新预告.md)
+[![Download](https://img.shields.io/badge/Download-2ea043?style=flat-square)](https://opt.3z9w.com) [![Website](https://img.shields.io/badge/Website-0078d4?style=flat-square)](https://www.3z9w.com) [![Changelog](https://img.shields.io/badge/Changelog-57606a?style=flat-square)](更新记录.md) [![Gitee mirror](https://img.shields.io/badge/Gitee%20mirror-fe7d37?style=flat-square)](https://gitee.com/opt3z9w/3z9wopt)
 
-[Discuss / suggest a feature](https://github.com/3z9w/3z9wopt/issues/new)
+</div>
+
+<div align="center">
+
+[![What's next](https://img.shields.io/badge/What%27s%20next-8250df?style=for-the-badge)](更新预告.md)
+
+[![Discuss / suggest a feature](https://img.shields.io/badge/Discuss%20/%20suggest-1f883d?style=for-the-badge)](https://github.com/3z9w/3z9wopt/issues/new)
+
+</div>
 
 Featured in [Ruanyifeng's Weekly, issue 417](https://www.ruanyifeng.com/blog/2026/10/weekly-issue-417.html) — a long-running Chinese tech newsletter.
 
