@@ -208,10 +208,6 @@ Released under [GPLv3](LICENSE):
 - **Distributed modifications must stay GPLv3** and keep the original copyright notice
 - **No warranty** — use at your own risk
 
-The "无名大叔" and "3z9wOpt" names, logo and donation QR code are not covered by the license; replace them in a fork.
-
-Third-party components: see [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
-
 ## 💛 Support
 
 If 3z9wOpt has been useful to you, feel free to support its ongoing maintenance with a voluntary WeChat donation. The software stays free, and donating never affects features or support priority.
