@@ -5,10 +5,10 @@
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/Windows%2010/11-0078d4?style=for-the-badge" alt="Windows 10/11" />
-<img src="https://img.shields.io/badge/GPLv3-2ea043?style=for-the-badge" alt="GPLv3" />
-<img src="https://img.shields.io/badge/15%20MB%20single%20exe-fe7d37?style=for-the-badge" alt="15 MB single exe" />
-<img src="https://img.shields.io/badge/10%20modules%20-%2032%20tools-8250df?style=for-the-badge" alt="10 modules, 32 tools" />
+<a href="https://www.3z9w.com"><img src="https://img.shields.io/badge/Windows%2010/11-0078d4?style=for-the-badge" width="199" alt="Windows 10/11"></a>
+<a href="LICENSE"><img src="https://img.shields.io/badge/GPLv3-2ea043?style=for-the-badge" width="95" alt="GPLv3"></a>
+<a href="https://opt.3z9w.com"><img src="https://img.shields.io/badge/15%20MB%20single%20exe-fe7d37?style=for-the-badge" width="213" alt="15 MB single exe"></a>
+<a href="https://www.3z9w.com"><img src="https://img.shields.io/badge/10%20modules%20-%2032%20tools-8250df?style=for-the-badge" width="272" alt="10 modules - 32 tools"></a>
 
 </div>
 
