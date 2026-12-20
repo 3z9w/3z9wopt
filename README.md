@@ -8,7 +8,7 @@
 
 ![界面演示：总览 → 垃圾清理 → 系统优化 → 启动项管理 → 磁盘空间 → 本机配置](docs/img/demo.gif)
 
-[下载](https://opt.3z9w.com) · [官网](https://www.3z9w.com) · [更新记录](更新记录.md) · [Gitee 镜像](https://gitee.com/opt3z9w/3z9wopt) · [English](README.en.md)
+[下载](https://opt.3z9w.com) · [官网](https://www.3z9w.com) · [更新预告](更新预告.md) · [参与讨论 / 提建议](https://github.com/3z9w/3z9wopt/issues/new) · [更新记录](更新记录.md) · [Gitee 镜像](https://gitee.com/opt3z9w/3z9wopt) · [English](README.en.md)
 
 已收录于阮一峰《科技爱好者周刊》[第 417 期](https://www.ruanyifeng.com/blog/2026/10/weekly-issue-417.html)
 
