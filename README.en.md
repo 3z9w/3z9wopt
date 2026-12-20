@@ -28,20 +28,14 @@ A portable Windows cleaner and optimizer in a single 15 MB executable. Clear jun
 <a href="https://opt.3z9w.com"><img src="https://img.shields.io/badge/Download-2ea043?style=for-the-badge" width="144" alt="Download"></a>
 <a href="https://www.3z9w.com"><img src="https://img.shields.io/badge/Website-0078d4?style=for-the-badge" width="120" alt="Website"></a>
 <a href="更新记录.md"><img src="https://img.shields.io/badge/Changelog-57606a?style=for-the-badge" width="149" alt="Changelog"></a>
-<a href="https://gitee.com/opt3z9w/3z9wopt"><img src="https://img.shields.io/badge/Gitee%20mirror-fe7d37?style=for-the-badge" width="176" alt="Gitee mirror"></a>
 <a href="README.md"><img src="https://img.shields.io/badge/%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-6e7781?style=for-the-badge" width="99" alt="简体中文"></a>
 
 </div>
 
 <div align="center">
 
-<a href="更新预告.md"><img src="https://img.shields.io/badge/What%27s%20next-8250df?style=for-the-badge" width="254" alt="What's next"></a>
-
-</div>
-
-<div align="center">
-
-<a href="https://github.com/3z9w/3z9wopt/issues/new"><img src="https://img.shields.io/badge/Discuss%20/%20suggest-1f883d?style=for-the-badge&logo=github&logoColor=white" width="401" alt="Discuss / suggest"></a>
+<a href="更新预告.md"><img src="https://img.shields.io/badge/What%27s%20next-8250df?style=for-the-badge" width="164" alt="What's next"></a>
+<a href="https://github.com/3z9w/3z9wopt/issues/new"><img src="https://img.shields.io/badge/Discuss%20/%20suggest-1f883d?style=for-the-badge&logo=github&logoColor=white" width="259" alt="Discuss / suggest"></a>
 
 </div>
 
