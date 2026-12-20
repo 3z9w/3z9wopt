@@ -3,15 +3,6 @@
 > [!WARNING]
 > ⚠️ **安全提醒**：本软件未购买签名，部分杀毒软件可能会误报隔离，使用前请先添加白名单或暂时关闭杀毒软件！
 
-<div align="center">
-
-<a href="https://www.3z9w.com"><img src="https://img.shields.io/badge/Windows%2010/11-0078d4?style=for-the-badge" width="199" alt="Windows 10/11"></a>
-<a href="LICENSE"><img src="https://img.shields.io/badge/GPLv3-2ea043?style=for-the-badge" width="95" alt="GPLv3"></a>
-<a href="https://opt.3z9w.com"><img src="https://img.shields.io/badge/14.6%20MB%20%E5%8D%95%E6%96%87%E4%BB%B6-fe7d37?style=for-the-badge" width="165" alt="14.6 MB 单文件"></a>
-<a href="https://www.3z9w.com"><img src="https://img.shields.io/badge/10%20%E6%A8%A1%E5%9D%97%20%C2%B7%2032%20%E5%B7%A5%E5%85%B7-8250df?style=for-the-badge" width="179" alt="10 模块 · 32 工具"></a>
-
-</div>
-
 一个能清理电脑垃圾、卸载软件、优化系统、管理开机启动项、分析磁盘空间占用、备份驱动、解读蓝屏、读取本机配置，共 10 个功能模块 + 32 个系统原生工具的 Windows 软件。  
 垃圾清理覆盖 9 组 93 项，AI 应用缓存和注册表死链也能清。  
 小巧、绿色、免安装，不联网、不收集任何数据。
